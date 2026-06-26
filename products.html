@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Products | Hindustan Timber Traders</title>
+    <meta name="description" content="Browse teak wood, sal wood, imported timber, door frames, and wooden doors from Hindustan Timber Traders.">
+    <link rel="stylesheet" href="assets/css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="index.html"><img class="brand-logo" src="assets/images/hindustan-timber-logo.jpg" alt="Hindustan Timber Traders logo"><span>Hindustan Timber Traders</span></a>
+        <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+        <nav class="nav-links" aria-label="Primary navigation"><a href="index.html">Home</a><a href="about.html">About Us</a><a class="active" href="products.html">Products</a><a href="contact.html">Contact Us</a></nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero" style="--hero-image: url('https://images.unsplash.com/photo-1517581177682-a085bb7ffb38?auto=format&fit=crop&w=1800&q=82');">
+        <div class="container page-hero-content reveal">
+          <span class="eyebrow">Product Catalog</span>
+          <h1>Timber, frames, and doors for premium construction.</h1>
+          <p class="lead">Search our core categories and send product-specific inquiries for fast pricing and stock confirmation.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <div><span class="eyebrow">Browse Products</span><h2>Choose by wood type, application, and finish.</h2></div>
+            <p>Use the filters to find suitable material for frames, doors, furniture, interiors, and structural construction.</p>
+          </div>
+
+          <div class="catalog-tools reveal">
+            <input class="input" type="search" placeholder="Search teak, chowkhat, pine, veneer..." data-product-search aria-label="Search products">
+            <select class="select" data-category-filter aria-label="Filter by category">
+              <option value="all">All Categories</option>
+              <option value="teak">Teak Wood</option>
+              <option value="sal">Sal Wood</option>
+              <option value="imported">Imported Timber</option>
+              <option value="frames">Door Frames</option>
+              <option value="doors">Wooden Doors</option>
+            </select>
+          </div>
+
+          <div class="grid catalog-grid">
+            <article id="teak" class="catalog-card reveal" data-product-card data-category="teak" data-title="Indian Teak">
+              <img loading="lazy" src="assets/images/teakwood-sample.png" alt="Indian teak wood sample boards">
+              <div class="catalog-body"><h3>Indian Teak</h3><p>Premium domestic teak for durable doors, frames, furniture, and elegant interior applications.</p><div class="tag-list"><span class="tag">Teak Wood</span><span class="tag">Premium Finish</span></div><button class="btn btn-green" type="button" data-inquiry="Indian Teak">Inquiry</button></div>
+            </article>
+            <article class="catalog-card reveal" data-product-card data-category="teak" data-title="Brazil Teakwood">
+              <img loading="lazy" src="assets/images/african-teak-stack.png" alt="Stacked Brazil teakwood timber sections">
+              <div class="catalog-body"><h3>Brazil Teakwood</h3><p>Reliable teakwood option for customers seeking strong timber with balanced cost and appearance.</p><div class="tag-list"><span class="tag">Teak Wood</span><span class="tag">Value Choice</span></div><button class="btn btn-green" type="button" data-inquiry="Brazil Teakwood">Inquiry</button></div>
+            </article>
+
+            <article id="sal" class="catalog-card reveal" data-product-card data-category="sal" data-title="Sal Wood Door Frames">
+              <a class="catalog-media-link" href="sal-wood-door-frames.html" aria-label="View Sal Wood Door Frames details"><img loading="lazy" src="assets/images/sal-wood-chowkhat.png" alt="Sal wood logs for door frames"></a>
+              <div class="catalog-body"><h3><a class="product-title-link" href="sal-wood-door-frames.html">Sal Wood Door Frames</a></h3><p>Strong, long-lasting sal frames for homes, apartments, offices, and institutional projects.</p><div class="tag-list"><span class="tag">Sal Wood</span><span class="tag">Chowkhat</span></div><div class="catalog-actions"><a class="btn btn-secondary" href="sal-wood-door-frames.html">View Details</a><button class="btn btn-green" type="button" data-inquiry="Sal Wood Door Frames">Inquiry</button></div></div>
+            </article>
+            <article class="catalog-card reveal" data-product-card data-category="sal" data-title="Structural Sal Timber">
+              <img loading="lazy" src="assets/images/construction-timber-stock.jpg" alt="Stacked structural construction timber">
+              <div class="catalog-body"><h3>Structural Timber</h3><p>Heavy-duty sal sections for practical construction use where strength and durability matter.</p><div class="tag-list"><span class="tag">Sal Wood</span><span class="tag">Construction</span></div><button class="btn btn-green" type="button" data-inquiry="Structural Sal Timber">Inquiry</button></div>
+            </article>
+
+            <article id="imported" class="catalog-card reveal" data-product-card data-category="imported" data-title="Pine Wood">
+              <img loading="lazy" src="assets/images/pine-wood-boards.jpg" alt="Light pine wood boards with visible grain">
+              <div class="catalog-body"><h3>Pine Wood</h3><p>Versatile imported pine for furniture, interiors, packaging, paneling, and general applications.</p><div class="tag-list"><span class="tag">Imported</span><span class="tag">Pine</span></div><button class="btn btn-green" type="button" data-inquiry="Pine Wood">Inquiry</button></div>
+            </article>
+            <article class="catalog-card reveal" data-product-card data-category="imported" data-title="Meranti">
+              <img loading="lazy" src="assets/images/imported-timber-htt5.png" alt="Meranti imported timber planks">
+              <div class="catalog-body"><h3>Meranti</h3><p>Popular imported timber option for joinery, frames, doors, and interior woodwork.</p><div class="tag-list"><span class="tag">Imported</span><span class="tag">Joinery</span></div><button class="btn btn-green" type="button" data-inquiry="Meranti">Inquiry</button></div>
+            </article>
+            <article id="frames" class="catalog-card reveal" data-product-card data-category="frames" data-title="Sal Wood Chowkhat">
+              <img loading="lazy" src="assets/images/sal-wood-chowkhat.png" alt="Sal wood stock for chowkhat">
+              <div class="catalog-body"><h3>Sal Wood Chowkhat</h3><p>Durable door frames for high-traffic residential and commercial construction needs.</p><div class="tag-list"><span class="tag">Door Frames</span><span class="tag">Sal</span></div><button class="btn btn-green" type="button" data-inquiry="Sal Wood Chowkhat">Inquiry</button></div>
+            </article>
+            <article class="catalog-card reveal" data-product-card data-category="frames" data-title="Teak Chowkhat">
+              <a class="catalog-media-link" href="teak-wood-door-frames.html" aria-label="View Teak Wood Door Frames details"><img loading="lazy" src="assets/images/teak-chowkhat-frame.jpg" alt="Teak wood chowkhat frame detail"></a>
+              <div class="catalog-body"><h3><a class="product-title-link" href="teak-wood-door-frames.html">Teak Chowkhat</a></h3><p>Premium teak frames for luxury homes, villas, showrooms, and feature entrances.</p><div class="tag-list"><span class="tag">Door Frames</span><span class="tag">Teak</span></div><div class="catalog-actions"><a class="btn btn-secondary" href="teak-wood-door-frames.html">View Details</a><button class="btn btn-green" type="button" data-inquiry="Teak Chowkhat">Inquiry</button></div></div>
+            </article>
+            <article class="catalog-card reveal" data-product-card data-category="frames" data-title="Custom Sizes">
+              <img loading="lazy" src="assets/images/custom-cut-timber-sizes.png" alt="Custom-cut timber sections in multiple sizes">
+              <div class="catalog-body"><h3>Custom Sizes</h3><p>Project-specific frame sizes and sections prepared according to requirement and availability.</p><div class="tag-list"><span class="tag">Door Frames</span><span class="tag">Custom</span></div><button class="btn btn-green" type="button" data-inquiry="Custom Door Frame Sizes">Inquiry</button></div>
+            </article>
+
+            <article id="doors" class="catalog-card reveal" data-product-card data-category="doors" data-title="Flush Doors">
+              <img loading="lazy" src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80" alt="Flush wooden door">
+              <div class="catalog-body"><h3>Flush Doors</h3><p>Clean, practical door options for modern homes, offices, apartments, and utility areas.</p><div class="tag-list"><span class="tag">Wooden Doors</span><span class="tag">Flush</span></div><button class="btn btn-green" type="button" data-inquiry="Flush Doors">Inquiry</button></div>
+            </article>
+            <article class="catalog-card reveal" data-product-card data-category="doors" data-title="Veneer Doors">
+              <img loading="lazy" src="assets/images/cnc-wooden-door.png" alt="Premium CNC carved wooden door">
+              <div class="catalog-body"><h3>Veneer Doors</h3><p>Elegant veneer door choices for warm interiors and premium room entrances.</p><div class="tag-list"><span class="tag">Wooden Doors</span><span class="tag">Veneer</span></div><button class="btn btn-green" type="button" data-inquiry="Veneer Doors">Inquiry</button></div>
+            </article>
+            <article class="catalog-card reveal" data-product-card data-category="doors" data-title="Laminated Doors">
+              <img loading="lazy" src="assets/images/laminated-wooden-door.jpeg" alt="Finished laminated wooden door">
+              <div class="catalog-body"><h3>Laminated Doors</h3><p>Durable laminated doors in multiple finishes for practical and polished interiors.</p><div class="tag-list"><span class="tag">Wooden Doors</span><span class="tag">Laminated</span></div><button class="btn btn-green" type="button" data-inquiry="Laminated Doors">Inquiry</button></div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div><h3>Hindustan Timber Traders</h3><p>Trusted supplier of premium teakwood, salwood, imported timber, door frames, wooden doors, and construction timber.</p><div class="socials"><a href="#">f</a><a href="#">ig</a><a href="#">in</a></div></div>
+        <div><h3>Quick Links</h3><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="products.html">Products</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
+        <div><h3>Product Categories</h3><ul><li>Teak Wood</li><li>Sal Wood</li><li>Imported Timber</li><li>Door Frames</li><li>Wooden Doors</li></ul></div>
+        <div><h3>Contact Details</h3><ul><li>Mob: 9410151165, 9410798506</li><li>Email: hindustantimbertraders@gmail.com</li><li>Hours: Mon-Sat, 9:00 AM - 6:00 PM</li></ul></div>
+      </div>
+      <div class="container copyright">© 2026 Hindustan Timber Traders. All rights reserved.</div>
+    </footer>
+    <a class="whatsapp" href="https://wa.me/919410151165" aria-label="Chat on WhatsApp">WA</a>
+    <script type="module" src="assets/js/main.js"></script>
+  </body>
+</html>
